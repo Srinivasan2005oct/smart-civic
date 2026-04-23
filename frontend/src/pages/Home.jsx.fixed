@@ -1,0 +1,33 @@
+import React from "react";
+import { Link } from "react-router-dom";
+import "./Home.css";
+
+function Home() {
+  return (
+    <div className="home-container">
+      <div className="home-hero">
+        <h1>Welcome to Smart Civic Complaint Portal</h1>
+        <p className="subtitle">
+          Report issues in your area with real-time verification and help improve your city
+        </p>
+        
+        <div className="btn-grid">
+          <Link to="/complaint" className="home-btn home-btn-complain">
+            🚨 Register Complaint
+          </Link>
+          <Link to="/track" className="home-btn home-btn-track">
+            🔍 Track Status
+          </Link>
+          <Link to="/citizen-login" className="home-btn home-btn-citizen">
+            👤 Citizen Login
+          </Link>
+          <Link to="/admin-login" className="home-btn home-btn-admin">
+            👨‍💼 Admin Login
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Home;

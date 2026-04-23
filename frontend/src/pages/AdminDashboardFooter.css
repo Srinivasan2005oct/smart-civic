@@ -1,0 +1,19 @@
+.page-footer {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: rgba(255,255,255,0.8);
+  padding: 2rem 0;
+  margin-top: 4rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.page-footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.page-footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
