@@ -1,9 +1,0 @@
-# Admin Dashboard Fixed (backup)
-Backend running, auth bypassed temporarily.
-
-To run frontend SPA properly:
-cd frontend
-npm install
-npm run dev
-
-Open localhost:5173/admin
